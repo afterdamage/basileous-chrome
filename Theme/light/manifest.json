@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Basileous Light",
+  "version": "1.0",
+  "description": "Basileous Light — stained cream with oxblood selection and a blood-red accent. Sharp, angular, no nonsense.",
+  "homepage_url": "https://basileous.com/chrome",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [229, 219, 220],
+      "frame_inactive": [239, 231, 232],
+      "background_tab": [239, 231, 232],
+      "background_tab_inactive": [239, 231, 232],
+      "toolbar": [248, 243, 243],
+      "toolbar_text": [28, 20, 21],
+      "toolbar_button_icon": [61, 49, 51],
+      "tab_text": [28, 20, 21],
+      "tab_background_text": [111, 100, 102],
+      "tab_background_text_inactive": [111, 100, 102],
+      "bookmark_text": [61, 49, 51],
+      "omnibox_background": [255, 251, 251],
+      "omnibox_text": [28, 20, 21],
+      "ntp_background": [248, 243, 243],
+      "ntp_text": [28, 20, 21],
+      "ntp_link": [214, 35, 74],
+      "ntp_header": [214, 35, 74]
+    },
+    "properties": {
+      "ntp_logo_alternate": 0
+    }
+  }
+}

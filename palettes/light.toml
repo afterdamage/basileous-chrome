@@ -1,0 +1,30 @@
+# Basileous Light — canonical palette (shared by every Basileous port)
+accent = "#d6234a"
+selection = "#f2d0d6"  # oxblood
+muted = "#6f6466"
+
+background = "#f8f3f3"  # stained cream
+dark_background = "#efe7e8"
+darker_background = "#e5dbdc"
+lighter_background = "#fffbfb"
+
+foreground = "#1c1415"
+dark_foreground = "#6f6466"
+light_foreground = "#3d3133"
+bright_foreground = "#000000"
+
+red = "#d6234a"      # blood
+yellow = "#946500"   # gold
+orange = "#b84a0a"   # ember
+green = "#3f7d08"    # absinthe
+cyan = "#087a75"     # glacier
+blue = "#1c66cc"     # sapphire
+magenta = "#c2288a"  # rose
+brown = "#7a3f1e"
+
+bright_red = "#b01a3c"
+bright_yellow = "#7a5300"
+bright_green = "#336806"
+bright_cyan = "#066461"
+bright_blue = "#7c4ddb"  # amethyst
+bright_magenta = "#a01f72"

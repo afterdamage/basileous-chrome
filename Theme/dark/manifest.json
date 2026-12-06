@@ -1,0 +1,37 @@
+{
+  "manifest_version": 3,
+  "name": "Basileous Dark",
+  "version": "1.0",
+  "description": "Basileous Dark — stained near-black with oxblood selection and a blood-red accent. Sharp, angular, no nonsense.",
+  "homepage_url": "https://basileous.com/chrome",
+  "icons": {
+    "16": "icons/icon16.png",
+    "32": "icons/icon32.png",
+    "48": "icons/icon48.png",
+    "128": "icons/icon128.png"
+  },
+  "theme": {
+    "colors": {
+      "frame": [11, 7, 8],
+      "frame_inactive": [16, 10, 11],
+      "background_tab": [16, 10, 11],
+      "background_tab_inactive": [16, 10, 11],
+      "toolbar": [21, 12, 13],
+      "toolbar_text": [238, 230, 232],
+      "toolbar_button_icon": [238, 230, 232],
+      "tab_text": [238, 230, 232],
+      "tab_background_text": [149, 138, 140],
+      "tab_background_text_inactive": [149, 138, 140],
+      "bookmark_text": [212, 202, 204],
+      "omnibox_background": [16, 10, 11],
+      "omnibox_text": [238, 230, 232],
+      "ntp_background": [21, 12, 13],
+      "ntp_text": [238, 230, 232],
+      "ntp_link": [255, 77, 109],
+      "ntp_header": [255, 77, 109]
+    },
+    "properties": {
+      "ntp_logo_alternate": 1
+    }
+  }
+}
