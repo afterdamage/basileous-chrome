@@ -121,7 +121,8 @@ def package(variant: str, src: Path) -> Path:
     zpath = rel / f"basileous-{variant}-{VERSION}.zip"
     with zipfile.ZipFile(zpath, "w", zipfile.ZIP_DEFLATED) as z:
         for f in sorted(src.rglob("*")):
-            if f.is_file():
+            # Skip the cache Chrome writes when the folder is loaded unpacked.
+            if f.is_file() and f.name != "Cached Theme.pak":
                 z.write(f, f.relative_to(src).as_posix())
     return zpath
 

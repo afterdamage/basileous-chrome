@@ -4,3 +4,6 @@ Thumbs.db
 __pycache__/
 *.crx
 *.pem
+
+# Written by Chrome when a theme is loaded unpacked
+Cached Theme.pak
