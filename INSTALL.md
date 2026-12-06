@@ -35,7 +35,7 @@ This regenerates `Theme/dark` and `Theme/light` from `palettes/*.toml` and write
 
 1. Register at the [Chrome Web Store Developer Dashboard](https://chrome.google.com/webstore/devconsole) (one-time registration fee).
 2. **New item** → upload `releases/basileous-dark-<version>.zip`. Repeat for the light zip — each theme is its own item.
-3. Category: **Themes**. Use `docs/preview-dark.png` / `docs/preview-light.png` (1280×800) as the screenshots.
+3. Fill in the listing from [`docs/store/LISTING.md`](docs/store/LISTING.md) — descriptions, category, screenshots and promo tiles are all ready there.
 4. Submit for review. To update later, bump `VERSION` in `scripts/build.py`, rebuild, and upload the new zip to the existing item.
 
 ## Customising

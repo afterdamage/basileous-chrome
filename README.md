@@ -50,7 +50,7 @@ scripts/build.py Generates Theme/* from the palettes and zips releases
 Theme/dark/      Basileous Dark — manifest.json + icons (load this unpacked)
 Theme/light/     Basileous Light — manifest.json + icons
 releases/        Packaged .zip builds for the Chrome Web Store
-docs/            Screenshots and website copy
+docs/            Screenshots, website copy, store listing copy + promo tiles
 INSTALL.md       Install and build instructions
 ```
 
